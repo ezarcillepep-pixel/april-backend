@@ -27,7 +27,7 @@ export default async function handler(req, res) {
             {
               parts: [
                 {
-                  text: "Gunakan foto pertama sebagai subjek utama dan foto kedua sebagai background. Gabungkan keduanya secara natural, pertahankan subjek utama, dan sesuaikan pencahayaan serta perspektif agar terlihat realistis."
+                  text: "Gunakan foto pertama sebagai subjek utama dan foto kedua sebagai background. Gabungkan keduanya secara natural. Pertahankan subjek utama dan sesuaikan pencahayaan, warna, ukuran, serta perspektif agar hasil terlihat realistis."
                 },
                 {
                   inline_data: {
